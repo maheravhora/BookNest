@@ -19,7 +19,7 @@ jobs:
 
       - name: Check required files exist
         run: |
-          if [ ! -f "README.md" ] || [ ! -f "books.csv" ]; then
+          if [ ! -f "Readme.md" ] || [ ! -f "books.csv" ]; then
             echo "Error: README.md or books.csv is missing!"
             exit 1
           fi
